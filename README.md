@@ -81,6 +81,7 @@
 - [Hosbah](https://github.com/fadymondy/hosbah) - Open-source (AGPL-3.0) server management and app hosting that can create VMs and LXC containers on Proxmox VE, install an agent on them and deploy apps with zero downtime.
 - [ferrum](https://github.com/anand34577/ferrum) - Fleet dashboard for Proxmox VE clusters and standalone nodes with live inventory, backups, HA, firewall and alerting.
 - [PVMSS](https://github.com/julienhmmt/pvmss) - Lightweight self-service web portal that lets users create and manage VMs without access to the Proxmox VE web UI.
+- [Nodvard Deck](https://github.com/nodvard/deck) - Self-hosted dashboard for servers, Proxmox VE guests, Docker stacks and Proxmox backups over SSH and the Proxmox API; source viewable (PolyForm Noncommercial), free for personal use, interface in German.
 
 ---
 
