@@ -367,6 +367,7 @@
 - [proxmove](https://github.com/ossobv/proxmove) - Migrate VMs between different Proxmox VE clusters with minimal downtime.
 - [machine-to-proxmox-lxc-ct-converter](https://github.com/my5t3ry/machine-to-proxmox-lxc-ct-converter) - Convert any GNU/Linux machine into a Proxmox LXC container.
 - [Move from VMware to Proxmox](https://ditchly.co/migrate/vmware-to-proxmox) - Step-by-step guide to import VMs from ESXi 6.5 to 8.0, with notes on vSAN, encrypted disks and Windows boot disks. Written by the Ditchly team.
+- [EnvMap](https://envmap.tech/vmware-to-proxmox/) - Open-source, self-hosted control plane that moves VMs from VMware ESXi to Proxmox VE in one click, including running Linux VMs without shutting them down (preview, proven in a lab).
 
 ---
 
