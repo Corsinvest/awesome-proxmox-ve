@@ -136,6 +136,7 @@
 - [SolusVM](https://solusvm.com/)
 - [Virtualizor](https://www.virtualizor.com/) [[Docs](https://www.virtualizor.com/docs/)]
 - [NodeRings](https://noderings.com) - SaaS control plane and VPS marketplace for providers running Proxmox VE (also VirtFusion and SolusVM 2).
+- [BillingServ](https://www.billingserv.com/integrations/proxmox/) - Cloud billing and automated VPS provisioning for Proxmox VE.
 
 ---
 
