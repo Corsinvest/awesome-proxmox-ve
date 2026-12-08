@@ -171,6 +171,7 @@
 - [PVE-UPS](https://github.com/ffind-dev/pve-ups) - UPS shutdown appliance for Proxmox VE with a web wizard, an alternative to NUT.
 - [XorMon](https://xormon.com/server/monitoring/Proxmox/Proxmox-monitoring.php) - Performance monitoring for Proxmox VE alongside servers, storage, databases and cloud.
 - [SMSTunnel](https://smstunnel.io/integrations/proxmox/) - Text alerts for failed PVE and PBS backups from your own Android phone, through a hosted service.
+- [NetCockpit](https://github.com/B2ZO0/netcockpit) - Self-hosted network monitoring cockpit that reads Proxmox VE nodes, VMs, LXC containers and storages with a read-only API token, and shows them next to the network map, servers, VMware and alerts.
 
 ---
 
