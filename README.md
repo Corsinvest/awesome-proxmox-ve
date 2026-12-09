@@ -247,7 +247,7 @@
 - [Proximo](https://github.com/john-broadway/proximo) - AI-driven natural-language assistant for managing Proxmox VE.
 - [mcp-proxmox](https://github.com/antonio-mello-ai/mcp-proxmox) - MCP server for managing Proxmox VE clusters through AI assistants.
 - [Proxmox Controller](https://github.com/themechanic-dev/claude-proxmox-controller) - Desktop app for Windows and Linux with a built-in MCP server: Claude manages guests, backups, consoles and files through per-host permission switches and approval windows.
-
+- [InfraChat](https://github.com/lordraw77/infrachat) - Self-hosted web UI (Angular + FastAPI) to manage Proxmox VE clusters and Linux hosts over SSH in natural language via MCP servers and local/cloud LLMs, with LDAP auth and an append-only audit trail.
 ---
 
 ## API & SDKs
