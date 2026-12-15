@@ -455,6 +455,7 @@
 - [proxmox-homelab-scripts](https://github.com/danymexi/proxmox-homelab-scripts) - Scripts for a single-node home lab: LXC provisioning, Cloudflare Tunnel setup, an Ollama + Open WebUI stack and scheduled backups.
 - [bmh-infra-scripts](https://github.com/geetmangal/bmh-infra-scripts) - Snapshot rotation for Proxmox VE VMs and containers by VMID or tag (keep N, skips locked guests, `qm`/`pct` or REST API), with KVM cloud-init, BGP anycast and vCenter scripts.
 - [proxmox-healthcheck](https://github.com/rollopack/proxmox-healthcheck) Lightweight health-check utility for Proxmox VE nodes, monitoring host resources, ZFS pools, storage, and guest states. (Author self-submission)
+- [pmx](https://github.com/fivetwenty-io/proxmox-cli) - Command-line client for Proxmox VE, Proxmox Backup Server, and Proxmox Datacenter Manager with named contexts and table, JSON, or YAML output.
 ---
 
 ## Benchmark & Comparisons
