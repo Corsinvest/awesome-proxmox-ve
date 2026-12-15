@@ -173,6 +173,7 @@
 - [SMSTunnel](https://smstunnel.io/integrations/proxmox/) - Text alerts for failed PVE and PBS backups from your own Android phone, through a hosted service.
 - [NetCockpit](https://github.com/B2ZO0/netcockpit) - Self-hosted network monitoring cockpit that reads Proxmox VE nodes, VMs, LXC containers and storages with a read-only API token, and shows them next to the network map, servers, VMware and alerts.
 - [pve-tty-dashboard](https://github.com/OwenOrcan/pve-tty-dashboard) - Live status screen on a Proxmox VE node's physical console (tty1): CPU, RAM, GPU, network, storage, UPS and guests, with a setup wizard and a Debian package.
+- [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - Self-hosted one-page dashboard for a whole home lab that reads each box over SSH with no agents, so a PVE node shows up next to the rest of the fleet with per-card GPU truth, power cost by the hour and priced AI training runs.
 
 ---
 
