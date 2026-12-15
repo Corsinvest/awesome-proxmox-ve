@@ -385,7 +385,7 @@
 - [VirtualizationHowTo - Proxmox](https://www.virtualizationhowto.com/tag/proxmox-ve/)
 - [The Homelab Wiki - Proxmox Section](https://wiki.homelabos.com/other/proxmox/)
 - [Peira Labs - Homelab & Proxmox Guides](https://peira.dev/tags/proxmox/)
-- [Kextcache - Proxmox helper scripts: what they change](https://kextcache.com/proxmox-helper-scripts-safe/)
+- [Kextcache - Proxmox helper scripts: what they change](https://kextcache.com/proxmox-helper-scripts-safe/) - What the community post-install, microcode, kernel-clean and LXC scripts change on a host, read at a pinned commit.
 
 ---
 
