@@ -296,6 +296,7 @@
 #### Go
 - [proxmox-api-go](https://github.com/Telmate/proxmox-api-go)
 - [go-proxmox](https://github.com/luthermonson/go-proxmox)
+- [proxmox-apiclient-go](https://github.com/fivetwenty-io/proxmox-apiclient-go) - Typed Go client for the Proxmox VE, Proxmox Backup Server, and Proxmox Datacenter Manager REST APIs.
 
 ---
 
