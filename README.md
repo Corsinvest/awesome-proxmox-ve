@@ -365,6 +365,7 @@
 - [MemoryLimit](https://memorylimit.dev/proxmox/) - Browser calculator that sets a VM's memory and ballooning minimum from the guest's observed usage, with the method and sources documented.
 - [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Browser tool that writes #cloud-config user-data for Ubuntu and Debian VMs (sudo user with SSH key, root and password login off, updates, ufw, fail2ban, swap), usable as a cicustom user snippet.
 - [Light Suite 4 Proxmox VE](https://github.com/AMN001/light-suite-4-proxmox-ve) - Simple web dashboard for a single Proxmox VE home server featuring ZFS & SMART monitoring, patch management, VM/LXC snapshots with rollback, and hardware control in a single dependency-free Python file.
+- [ZFS RAID Calculator](https://ctkconnect.com/tools/zfs-raid-calculator) - Browser calculator for RAIDZ and mirror pools that shows how volblocksize changes the amount of VM disk data that fits, with the formulas and tests on GitHub.
 
 ---
 
