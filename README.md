@@ -228,6 +228,7 @@
 - [tailmox](https://github.com/willjasen/tailmox) - Cluster Proxmox VE nodes over Tailscale.
 - [Tailscale](https://tailscale.com/docs/integrations/proxmox) - Guide to running Tailscale on Proxmox VE hosts.
 - [NSL.SH](https://github.com/Yundera/mesh-router-root) - Free, open-source domain routing that gives self-hosted services an HTTPS subdomain without port forwarding.
+- [WireGuard on Proxmox VE: host, VM or LXC](https://www.vpnsmith.com/blog/wireguard-proxmox-2026) - Compares the three placements and gives the two LXC config lines that pass /dev/net/tun to an unprivileged container.
 
 ---
 
