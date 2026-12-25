@@ -369,6 +369,7 @@
 - [Light Suite 4 Proxmox VE](https://github.com/AMN001/light-suite-4-proxmox-ve) - Simple web dashboard for a single Proxmox VE home server featuring ZFS & SMART monitoring, patch management, VM/LXC snapshots with rollback, and hardware control in a single dependency-free Python file.
 - [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Proxy checker and rotating local HTTP/SOCKS5 gateway, with a pct-based helper that installs it as a service in an existing unprivileged Debian LXC from a checksum-verified bundle and rolls back on failure.
 - [public_scripts](https://github.com/modem7/public_scripts) - Bash scripts to build Ubuntu cloud-init templates and LXC containers, and tune ZFS (submitted by the author).
+- [Neckrez cloud-init generator](https://neckrez.tech/tools/cloud-init-generator) - Browser tool that writes #cloud-config user-data for Ubuntu and Debian VMs, with an SSH key user, firewall, fail2ban, automatic updates and swap.
 
 ---
 
