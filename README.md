@@ -207,6 +207,7 @@
 - [ServerCrate](https://servercrate.net/proxmox-backup-server-hosting/) - Hosted Proxmox Backup Server datastores in Los Angeles, from 100 GB, with a backup token that cannot delete or prune.
 
 ---
+- [BackupGrid](https://github.com/Maffiay/backupgrid) - Zero-dependency single-container self-hosted backup audit monitor (Node.js 24 + native SQLite with WAL-safe online `backupgrid snapshot`) that ingests Proxmox VE, Proxmox Backup Server (PBS), Veeam, Synology, TrueNAS, Restic, Borg, and `pg_dump` completion emails via built-in SMTP `:2525` to catch silent 0 KB `exit 0` failures and archive size drops. [[Live Demo](https://maffiay.github.io/backupgrid/)]
 
 ## Storage
 
