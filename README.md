@@ -82,6 +82,7 @@
 - [ferrum](https://github.com/anand34577/ferrum) - Fleet dashboard for Proxmox VE clusters and standalone nodes with live inventory, backups, HA, firewall and alerting.
 - [PVMSS](https://github.com/julienhmmt/pvmss) - Lightweight self-service web portal that lets users create and manage VMs without access to the Proxmox VE web UI.
 - [Nodvard Deck](https://github.com/nodvard/deck) - Self-hosted dashboard for servers, Proxmox VE guests, Docker stacks and Proxmox backups over SSH and the Proxmox API; source viewable (PolyForm Noncommercial), free for personal use, interface in German.
+- [Orbit Web](https://github.com/JustNetWorker/Orbit) - MIT-licensed Proxmox VE web dashboard with customizable themes, resource history, PCI diagnostics, and native login; public beta tested against synthetic fixtures.
 
 ---
 
