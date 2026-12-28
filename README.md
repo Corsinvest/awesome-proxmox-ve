@@ -477,6 +477,7 @@
 - [Mini PC Idle Power Table](https://sheley.org/mini-pc-idle-power/) - Measured idle and load watts for common Proxmox mini PCs, each linked to its source.
 - [Starry Hope Mini PC Comparison Chart](https://www.starryhope.com/minipcs/minipc-comparison-chart/) - Sortable chart of about 390 mini PCs with CPU, PassMark CPU Mark, memory, storage, and ports.
 - [Homelab Power Cost Calculator](https://gadgetfinder.org/homelab-power-calculator) - Yearly electricity cost of a Proxmox host and other always-on gear, device by device.
+- [Used Home Server Parts List](https://gear.casa/home-server-build) - Used parts that fit together for a home server running Plex or a few VMs, with current US asking prices from eBay.
 
 ---
 
