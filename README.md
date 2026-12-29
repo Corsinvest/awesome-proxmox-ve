@@ -538,6 +538,7 @@
 
 ### macOS
 - [ProxmoxBar](https://github.com/ryzenixx/proxmoxbar-macos) - Native macOS menu bar app for monitoring and controlling Proxmox VE resources.
+- [Homelab Bar](https://apps.apple.com/us/app/id6842864358) - Paid macOS menu bar app for monitoring Proxmox VE nodes and starting or stopping VMs and containers, with Synology and TrueNAS support.
 
 ### Windows & Linux
 - [VirtDeck](https://github.com/mcluremail/virtdeck) - Native desktop client for Proxmox VE: monitoring, VM/container management, backups and direct Proxmox Backup Server integration (PySide6, Windows and Linux).
