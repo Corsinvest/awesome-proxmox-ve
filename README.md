@@ -206,6 +206,7 @@
 - [BackupZit](https://github.com/Max-Zit/backupzit) - Open-source (AGPLv3) backup server for Proxmox VE 7, 8 and 9 VMs and containers, also VMware, Hyper-V and physical machines: changed-block backups, instant recovery, boot tests and off-site copies. [[Site](https://backupzit.com/)] [[Guide](https://backupzit.com/guides/proxmox-vm-backup/)]
 - [S3 Compatible](https://github.com/sufficit/sufficit-proxmox-s3) - Shared S3 storage for Proxmox VE backups with resumable uploads and SHA-256 verification on restore.
 - [ServerCrate](https://servercrate.net/proxmox-backup-server-hosting/) - Hosted Proxmox Backup Server datastores in Los Angeles, from 100 GB, with a backup token that cannot delete or prune.
+- [BackupGrid](https://github.com/Maffiay/backupgrid) - Self-hosted monitor that reads backup reports from Proxmox VE, Proxmox Backup Server, and other tools, and flags empty or shrunken backups. [[Live Demo](https://maffiay.github.io/backupgrid/)]
 
 ---
 
