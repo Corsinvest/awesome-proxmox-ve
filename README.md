@@ -431,6 +431,7 @@
 - [proxmox-ftagent](https://github.com/Flowtriq/proxmox-ftagent) - One-command LXC deployment of the Flowtriq DDoS detection agent on Proxmox VE, with automatic dependency and systemd service setup.
 - [Proxmox VE Security Advisories](https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/) - Official list of security advisories for Proxmox VE.
 - [Proxmox VE Security Reporting](https://pve.proxmox.com/wiki/Security_Reporting) - Official procedure for reporting a vulnerability to Proxmox.
+- [quenvelt](https://github.com/Denny-Lin/quenvelt) - Read-only command-line tool that shows how far one Proxmox VE account or API token can reach: full control, guests and backups.
 
 ---
 
