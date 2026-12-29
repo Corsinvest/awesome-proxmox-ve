@@ -373,6 +373,7 @@
 - [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies, checks them on the site you need and serves the working ones to your programs through one address. A pct-based helper installs it as a service in an existing unprivileged Debian LXC from a checksum-verified bundle and rolls back on failure.
 - [public_scripts](https://github.com/modem7/public_scripts) - Bash scripts to build Ubuntu cloud-init templates and LXC containers, and tune ZFS (submitted by the author).
 - [Neckrez cloud-init generator](https://neckrez.tech/tools/cloud-init-generator) - Browser tool that writes #cloud-config user-data for Ubuntu and Debian VMs, with an SSH key user, firewall, fail2ban, automatic updates and swap.
+- [EIA-310 Rack Fit Calculator](https://github.com/BayProto/rack-fit-calculator) - Open-source 10"/19" rack fit checker for mini-PC nodes (submitted by the author).
 
 ---
 
