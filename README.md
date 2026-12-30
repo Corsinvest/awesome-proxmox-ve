@@ -245,6 +245,7 @@
 - [Homedex](https://github.com/HarshShah0203/homedex) - Read-only homelab inventory that lists Proxmox VE nodes, VMs and LXC containers with a PVEAuditor token and links them to Docker services, reverse proxy routes and certificate expiry.
 - [Proxmox Report Generator](https://github.com/AungThuMyint/ProxmoxReportGenerator) - Generate infrastructure reports for Proxmox VE clusters.
 - [Netbox-SSOT](https://github.com/bl4ko/netbox-ssot) - Microservice that syncs objects from multiple sources, Proxmox VE included, into NetBox.
+- [Scanopy](https://github.com/scanopy/scanopy) - Network documentation tool that reads VMs, LXC containers and the node running each from Proxmox VE, and draws them in a workload diagram.
 
 ---
 
