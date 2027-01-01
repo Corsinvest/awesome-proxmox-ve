@@ -257,6 +257,7 @@
 - [Proxmox Controller](https://github.com/themechanic-dev/claude-proxmox-controller) - Desktop app for Windows and Linux with a built-in MCP server: Claude manages guests, backups, consoles and files through per-host permission switches and approval windows.
 - [InfraChat](https://github.com/lordraw77/infrachat) - Self-hosted web UI (Angular + FastAPI) to manage Proxmox VE clusters and Linux hosts over SSH in natural language via MCP servers and local/cloud LLMs, with LDAP auth and an append-only audit trail.
 - [HighClaws](https://github.com/highclaws-com/highclaws-core) - Open-source cloud sandbox platform for Hermes agents: Proxmox KVM-isolated sandboxes on bare metal or a spare PC, with web console, shared browser, backups, and billing. Self-submission by the HighClaws team.
+- [OpenSphere](https://github.com/TimothyVang/opensphere) - Self-hosted MCP server and web console for managing Proxmox VE alongside VMware vSphere and ESXi, with dry-run plans and role-based access. Self-submission by the author.
 ---
 
 ## API & SDKs
